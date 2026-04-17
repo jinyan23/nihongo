@@ -1,0 +1,12 @@
+# Core transcription package
+faster-whisper==1.2.1
+
+# Repo-local ffmpeg fallback
+imageio-ffmpeg==0.6.0
+
+# CUDA runtime libraries for faster-whisper GPU inference
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.21.0.82
+
+# Optional CUDA compiler package installed in the venv
+nvidia-cuda-nvcc-cu12==12.9.86
